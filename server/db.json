@@ -1,0 +1,420 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombres": "Admin",
+      "apellidos": "Sistema",
+      "email": "admin@taller.com",
+      "password": "admin123",
+      "rol": "ADMIN",
+      "nombres_user": "Admin Sistema"
+    },
+    {
+      "id": 2,
+      "nombres": "Carlos",
+      "apellidos": "Pérez",
+      "email": "carlos@email.com",
+      "password": "123456",
+      "rol": "CLIENTE",
+      "nombres_user": "Carlos Pérez"
+    },
+    {
+      "id": 3,
+      "nombres": "María",
+      "apellidos": "González",
+      "email": "maria@email.com",
+      "password": "123456",
+      "rol": "CLIENTE",
+      "nombres_user": "María González"
+    }
+  ],
+  "talleres": [
+    {
+      "id": 1,
+      "nombre": "AutoFix Central",
+      "descripcion": "Taller automotriz especializado en mecánica general y electrónica",
+      "email": "contacto@autofix.com",
+      "telefono": "0991234567",
+      "telefono_ws": "0991234567"
+    },
+    {
+      "id": 2,
+      "nombre": "MegaMotors Service",
+      "descripcion": "Centro de servicio automotriz premium",
+      "email": "info@megamotors.com",
+      "telefono": "0987654321",
+      "telefono_ws": "0987654321"
+    }
+  ],
+  "sucursales": [
+    {
+      "id": 1,
+      "id_taller": 1,
+      "nombre": "AutoFix Norte",
+      "descripcion": "Sucursal principal zona norte",
+      "direccion": "Av. América N35-12 y Naciones Unidas",
+      "email": "norte@autofix.com",
+      "telefono": "0991234567",
+      "telefono_ws": "0991234567",
+      "latitud": "-0.1807",
+      "longitud": "-78.4678",
+      "es_matriz": true,
+      "abierto_24_horas": false,
+      "hora_apertura": "08:00",
+      "hora_cierre": "18:00"
+    },
+    {
+      "id": 2,
+      "id_taller": 1,
+      "nombre": "AutoFix Sur",
+      "descripcion": "Sucursal zona sur",
+      "direccion": "Av. Maldonado S12-45",
+      "email": "sur@autofix.com",
+      "telefono": "0991234568",
+      "telefono_ws": "0991234568",
+      "latitud": "-0.2500",
+      "longitud": "-78.5200",
+      "es_matriz": false,
+      "abierto_24_horas": true,
+      "hora_apertura": "00:00",
+      "hora_cierre": "23:59"
+    }
+  ],
+  "agendamientos": [
+    {
+      "id": 1,
+      "id_usuario": 2,
+      "id_sucursal": 1,
+      "fecha_cita": "2026-07-10",
+      "fecha_cita_formatt": "10 de Julio 2026",
+      "hora_inicio": "09:00",
+      "hora_fin": "10:00",
+      "usuario": {
+        "nombres": "Carlos",
+        "apellidos": "Pérez"
+      },
+      "sucursal": {
+        "nombre": "AutoFix Norte"
+      },
+      "vehiculo": {
+        "marca": "Toyota",
+        "modelo": "Corolla",
+        "color": "Blanco",
+        "anio": 2022,
+        "tipo_vehiculo": { "value": "Sedán" }
+      }
+    }
+  ],
+  "preguntas-frecuentes": [
+    {
+      "id": 1,
+      "pregunta": "¿Cómo agendo una cita en el taller?",
+      "respuesta": "Puedes agendar una cita desde la aplicación móvil, seleccionando el taller y la sucursal de tu preferencia, luego elige la fecha y hora disponible.",
+      "es_previa": false
+    },
+    {
+      "id": 2,
+      "pregunta": "¿Qué tipos de vehículos atienden?",
+      "respuesta": "Atendemos todo tipo de vehículos: sedanes, SUVs, camionetas, motos y vehículos comerciales livianos.",
+      "es_previa": false
+    }
+  ],
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Carlos",
+      "apellido": "Pérez Mendoza",
+      "cedula": "1712345678",
+      "telefono": "0991234567",
+      "email": "carlos.perez@email.com",
+      "direccion": "Av. 6 de Diciembre N35-17, Quito"
+    },
+    {
+      "id": 2,
+      "nombre": "María",
+      "apellido": "González López",
+      "cedula": "0912345678",
+      "telefono": "0987654321",
+      "email": "maria.gonzalez@email.com",
+      "direccion": "Urdesa Central, Guayaquil"
+    },
+    {
+      "id": 3,
+      "nombre": "José",
+      "apellido": "Ramírez Torres",
+      "cedula": "0102345678",
+      "telefono": "0976543210",
+      "email": "jose.ramirez@email.com",
+      "direccion": "Av. Solano 12-45, Cuenca"
+    },
+    {
+      "id": 4,
+      "nombre": "Ana",
+      "apellido": "Suárez Vega",
+      "cedula": "1302345678",
+      "telefono": "0965432109",
+      "email": "ana.suarez@email.com",
+      "direccion": "Calle Bolívar 8-23, Ambato"
+    }
+  ],
+  "vehiculos": [
+    {
+      "id": 1,
+      "placa": "PBA-1234",
+      "marca": "Toyota",
+      "modelo": "Corolla",
+      "anio": 2022,
+      "color": "Blanco",
+      "tipo": "Sedán",
+      "kilometraje": 35000,
+      "id_cliente": 1,
+      "cliente_nombre": "Carlos Pérez Mendoza"
+    },
+    {
+      "id": 2,
+      "placa": "GYE-5678",
+      "marca": "Chevrolet",
+      "modelo": "Tracker",
+      "anio": 2023,
+      "color": "Gris",
+      "tipo": "SUV",
+      "kilometraje": 18000,
+      "id_cliente": 2,
+      "cliente_nombre": "María González López"
+    },
+    {
+      "id": 3,
+      "placa": "ABC-9012",
+      "marca": "Hyundai",
+      "modelo": "Tucson",
+      "anio": 2021,
+      "color": "Negro",
+      "tipo": "SUV",
+      "kilometraje": 52000,
+      "id_cliente": 1,
+      "cliente_nombre": "Carlos Pérez Mendoza"
+    },
+    {
+      "id": 4,
+      "placa": "CUE-3456",
+      "marca": "Kia",
+      "modelo": "Sportage",
+      "anio": 2020,
+      "color": "Rojo",
+      "tipo": "SUV",
+      "kilometraje": 67000,
+      "id_cliente": 3,
+      "cliente_nombre": "José Ramírez Torres"
+    },
+    {
+      "id": 5,
+      "placa": "AMB-7890",
+      "marca": "Nissan",
+      "modelo": "Sentra",
+      "anio": 2019,
+      "color": "Azul",
+      "tipo": "Sedán",
+      "kilometraje": 89000,
+      "id_cliente": 4,
+      "cliente_nombre": "Ana Suárez Vega"
+    }
+  ],
+  "servicios": [
+    {
+      "id": 1,
+      "nombre": "Cambio de aceite",
+      "descripcion": "Cambio de aceite de motor y filtro de aceite",
+      "precio": 35.00,
+      "duracion": "30 min"
+    },
+    {
+      "id": 2,
+      "nombre": "Alineación y balanceo",
+      "descripcion": "Alineación computarizada y balanceo de las 4 ruedas",
+      "precio": 25.00,
+      "duracion": "45 min"
+    },
+    {
+      "id": 3,
+      "nombre": "Cambio de pastillas de freno",
+      "descripcion": "Reemplazo de pastillas de freno delanteras o traseras",
+      "precio": 45.00,
+      "duracion": "1 hora"
+    },
+    {
+      "id": 4,
+      "nombre": "Diagnóstico electrónico",
+      "descripcion": "Escaneo computarizado del sistema electrónico del vehículo con equipo OBD2",
+      "precio": 20.00,
+      "duracion": "20 min"
+    },
+    {
+      "id": 5,
+      "nombre": "Cambio de batería",
+      "descripcion": "Reemplazo de batería del vehículo incluye revisión del sistema eléctrico",
+      "precio": 15.00,
+      "duracion": "15 min"
+    }
+  ],
+  "repuestos": [
+    {
+      "id": 1,
+      "codigo": "REP-001",
+      "nombre": "Filtro de aceite universal",
+      "descripcion": "Filtro de aceite compatible con la mayoría de vehículos sedán",
+      "precio": 8.50,
+      "stock": 45
+    },
+    {
+      "id": 2,
+      "codigo": "REP-002",
+      "nombre": "Pastillas de freno delanteras",
+      "descripcion": "Juego de pastillas de freno cerámicas para discos ventilados",
+      "precio": 32.00,
+      "stock": 20
+    },
+    {
+      "id": 3,
+      "codigo": "REP-003",
+      "nombre": "Aceite motor 10W-40 (galón)",
+      "descripcion": "Aceite sintético de alta calidad para motor, presentación de 1 galón",
+      "precio": 28.00,
+      "stock": 30
+    },
+    {
+      "id": 4,
+      "codigo": "REP-004",
+      "nombre": "Bujía de iridio",
+      "descripcion": "Bujía de iridio de alto rendimiento, unidad",
+      "precio": 12.00,
+      "stock": 60
+    },
+    {
+      "id": 5,
+      "codigo": "REP-005",
+      "nombre": "Filtro de aire",
+      "descripcion": "Filtro de aire para motor, modelo universal",
+      "precio": 15.00,
+      "stock": 35
+    },
+    {
+      "id": 6,
+      "codigo": "REP-006",
+      "nombre": "Batería 12V 60Ah",
+      "descripcion": "Batería de arranque libre de mantenimiento para vehículo liviano",
+      "precio": 95.00,
+      "stock": 10
+    }
+  ],
+  "reparaciones": [
+    {
+      "id": 1,
+      "id_cliente": 1,
+      "id_vehiculo": 1,
+      "cliente_nombre": "Carlos Pérez Mendoza",
+      "vehiculo_info": "Toyota Corolla 2022 (PBA-1234)",
+      "descripcion": "Ruido extraño en el motor al acelerar, posible falla en la cadena de distribución",
+      "diagnostico": "Cadena de distribución desgastada, requiere reemplazo",
+      "estado": "en_progreso",
+      "fecha_ingreso": "2026-07-01",
+      "fecha_estimada": "2026-07-08",
+      "fecha_entrega": null
+    },
+    {
+      "id": 2,
+      "id_cliente": 2,
+      "id_vehiculo": 2,
+      "cliente_nombre": "María González López",
+      "vehiculo_info": "Chevrolet Tracker 2023 (GYE-5678)",
+      "descripcion": "Frenos hacen ruido al frenar, vibración en el volante",
+      "diagnostico": "Discos de freno desgastados y pastillas en mal estado",
+      "estado": "pendiente",
+      "fecha_ingreso": "2026-07-05",
+      "fecha_estimada": "2026-07-12",
+      "fecha_entrega": null
+    },
+    {
+      "id": 3,
+      "id_cliente": 3,
+      "id_vehiculo": 4,
+      "cliente_nombre": "José Ramírez Torres",
+      "vehiculo_info": "Kia Sportage 2020 (CUE-3456)",
+      "descripcion": "Mantenimiento general de los 60.000 km",
+      "diagnostico": "Se realizó cambio de aceite, filtros, bujías y revisión general",
+      "estado": "completada",
+      "fecha_ingreso": "2026-06-25",
+      "fecha_estimada": "2026-06-27",
+      "fecha_entrega": "2026-06-27"
+    }
+  ],
+  "presupuestos": [
+    {
+      "id": 1,
+      "numero": "PRES-0001",
+      "id_cliente": 1,
+      "id_vehiculo": 1,
+      "cliente_nombre": "Carlos Pérez Mendoza",
+      "vehiculo_info": "Toyota Corolla 2022 (PBA-1234)",
+      "items": [
+        { "tipo": "servicio", "nombre": "Diagnóstico electrónico", "cantidad": 1, "precio_unitario": 20.00, "subtotal": 20.00 },
+        { "tipo": "servicio", "nombre": "Cambio de aceite", "cantidad": 1, "precio_unitario": 35.00, "subtotal": 35.00 },
+        { "tipo": "repuesto", "nombre": "Aceite motor 10W-40 (galón)", "cantidad": 1, "precio_unitario": 28.00, "subtotal": 28.00 },
+        { "tipo": "repuesto", "nombre": "Filtro de aceite universal", "cantidad": 1, "precio_unitario": 8.50, "subtotal": 8.50 }
+      ],
+      "subtotal": 91.50,
+      "iva": 14.64,
+      "total": 106.14,
+      "estado": "aprobado",
+      "observaciones": "Cliente acepta el presupuesto, se procede con el trabajo",
+      "fecha": "2026-07-01"
+    },
+    {
+      "id": 2,
+      "numero": "PRES-0002",
+      "id_cliente": 2,
+      "id_vehiculo": 2,
+      "cliente_nombre": "María González López",
+      "vehiculo_info": "Chevrolet Tracker 2023 (GYE-5678)",
+      "items": [
+        { "tipo": "servicio", "nombre": "Cambio de pastillas de freno", "cantidad": 2, "precio_unitario": 45.00, "subtotal": 90.00 },
+        { "tipo": "repuesto", "nombre": "Pastillas de freno delanteras", "cantidad": 2, "precio_unitario": 32.00, "subtotal": 64.00 }
+      ],
+      "subtotal": 154.00,
+      "iva": 24.64,
+      "total": 178.64,
+      "estado": "pendiente",
+      "observaciones": "Esperando aprobación del cliente",
+      "fecha": "2026-07-05"
+    }
+  ],
+  "facturas": [
+    {
+      "id": 1,
+      "numero": "FAC-0001",
+      "id_presupuesto": 1,
+      "id_cliente": 1,
+      "cliente_nombre": "Carlos Pérez Mendoza",
+      "fecha": "2026-07-03",
+      "subtotal": 91.50,
+      "iva": 14.64,
+      "total": 106.14,
+      "metodo_pago": "Transferencia",
+      "estado": "pagada",
+      "observaciones": "Pago recibido por transferencia bancaria"
+    },
+    {
+      "id": 2,
+      "numero": "FAC-0002",
+      "id_presupuesto": null,
+      "id_cliente": 3,
+      "cliente_nombre": "José Ramírez Torres",
+      "fecha": "2026-06-27",
+      "subtotal": 85.00,
+      "iva": 13.60,
+      "total": 98.60,
+      "metodo_pago": "Efectivo",
+      "estado": "pagada",
+      "observaciones": "Mantenimiento general 60.000km"
+    }
+  ]
+}
